@@ -51,7 +51,7 @@ public final class OneCompanion {
 
     private void addCreativeTabItems(BuildCreativeModeTabContentsEvent event) {
         if (event.getTabKey() == CreativeModeTabs.SPAWN_EGGS) {
-            event.accept(COMPANION_SPAWN_EGG);
+            event.accept(COMPANION_SPAWN_EGG.get());
         }
     }
 }
